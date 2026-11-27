@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" rx="16" fill="#0d0f12"/>
-  <path d="M24 26h52v12H58v36H44V38H24z" fill="#00e5a0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Jugo">
+<g transform="matrix(0.51587987,0,-0.12480447,1,39.8447,0.64892269)" fill="#1975d1">
+    <rect x="48" y="0" width="18" height="512" opacity="1"/>
+    <rect x="78" y="0" width="29" height="512" opacity="0.5"/>
+    <rect x="119" y="0" width="47" height="512" opacity="0.25"/>
+    <rect x="180" y="0" width="76" height="512" opacity="0.125"/>
+    <rect x="270" y="0" width="124" height="512" opacity="0.0625"/>
+    <rect x="408" y="0" width="166" height="512" opacity="0.03125"/>
+    <rect x="588" y="0" width="320" height="512" opacity="0.015625"/>
+  </g>
+<g transform="translate(54 155)">
+  <rect width="404" height="202" rx="3" fill="#fff"/>
+  <path d="M0 0h404v67.5H0z" fill="#173b84"/>
+  <path d="M0 134.5h404v67.5H0z" fill="#c62837"/>
+  <path transform="translate(30 2) scale(.85)" d="m202 38 19 59h62l-50 37 19 60-50-37-50 37 19-60-50-37h62z" fill="#c52232" stroke="#f5c443" stroke-width="7" stroke-linejoin="round"/>
+  <text x="202" y="51" text-anchor="middle" font-family="system-ui,sans-serif" font-size="60" font-weight="800" fill="#b91d30" stroke="white" stroke-width="4" paint-order="stroke">Jugo</text>
+</g>
 </svg>
